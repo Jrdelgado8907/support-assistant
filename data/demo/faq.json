@@ -1,0 +1,256 @@
+[
+  {
+    "id": "buy-plan",
+    "tags": [
+      "plans",
+      "payments"
+    ],
+    "answer": {
+      "es": "Entra en «Planes», elige el plan y paga con tarjeta. El acceso se activa en cuanto se confirma el pago.",
+      "en": "Go to «Plans», pick a plan and pay by card. Access turns on as soon as the payment is confirmed."
+    },
+    "questions": {
+      "es": [
+        "¿Cómo compro un plan?",
+        "Quiero pagar la membresía",
+        "¿Dónde me suscribo?"
+      ],
+      "en": [
+        "How do I buy a plan?",
+        "I want to pay for the membership",
+        "Where do I sign up for a plan?"
+      ]
+    }
+  },
+  {
+    "id": "plan-renewal",
+    "tags": [
+      "plans",
+      "payments"
+    ],
+    "answer": {
+      "es": "Sí. La suscripción se renueva cada mes y puedes cancelarla cuando quieras desde «Mi cuenta» → «Suscripción».",
+      "en": "Yes. The subscription renews every month and you can cancel it anytime from «My account» → «Subscription»."
+    },
+    "questions": {
+      "es": [
+        "¿La suscripción se renueva sola?",
+        "¿Me van a cobrar cada mes?",
+        "¿Cómo cancelo la suscripción?"
+      ],
+      "en": [
+        "Does the subscription renew automatically?",
+        "Will I be charged every month?",
+        "How do I cancel my subscription?"
+      ]
+    }
+  },
+  {
+    "id": "refund-policy",
+    "tags": [
+      "payments"
+    ],
+    "answer": {
+      "es": "Puedes pedir el reembolso en los primeros 7 días desde la compra escribiendo a soporte con el correo de tu cuenta.",
+      "en": "You can ask for a refund within 7 days of purchase by writing to support from your account email."
+    },
+    "questions": {
+      "es": [
+        "¿Cuál es la política de reembolso?",
+        "¿Me devuelven el dinero si no me gusta?"
+      ],
+      "en": [
+        "What is the refund policy?",
+        "Can I get my money back if I don't like it?"
+      ]
+    }
+  },
+  {
+    "id": "live-class-schedule",
+    "tags": [
+      "classes"
+    ],
+    "answer": {
+      "es": "Las sesiones en vivo son los martes y jueves a las 19:00. La página muestra la hora en tu zona horaria.",
+      "en": "Live sessions are on Tuesdays and Thursdays at 7 pm. The page shows the time in your own time zone."
+    },
+    "questions": {
+      "es": [
+        "¿A qué hora son las sesiones en vivo?",
+        "¿Qué días hay clase?",
+        "¿Hay clase hoy?"
+      ],
+      "en": [
+        "What time are the live sessions?",
+        "Which days are there classes?",
+        "Is there class today?"
+      ]
+    }
+  },
+  {
+    "id": "class-replays",
+    "tags": [
+      "classes"
+    ],
+    "answer": {
+      "es": "Sí. Cada sesión queda grabada en «Grabaciones» al día siguiente.",
+      "en": "Yes. Every session is saved in «Recordings» the next day."
+    },
+    "questions": {
+      "es": [
+        "¿Puedo ver una clase que me perdí?",
+        "¿Las clases quedan grabadas?",
+        "¿Dónde están las repeticiones?"
+      ],
+      "en": [
+        "Can I watch a class I missed?",
+        "Are the classes recorded?",
+        "Where are the replays?"
+      ]
+    }
+  },
+  {
+    "id": "password-reset",
+    "tags": [
+      "account"
+    ],
+    "answer": {
+      "es": "En la página de entrada pulsa «¿Olvidaste tu contraseña?» y te llegará un enlace al correo para crear una nueva.",
+      "en": "On the sign-in page click «Forgot your password?» and you'll get an email link to set a new one."
+    },
+    "questions": {
+      "es": [
+        "Olvidé mi contraseña",
+        "¿Cómo cambio la contraseña?",
+        "¿Cómo recupero mi cuenta?"
+      ],
+      "en": [
+        "I forgot my password",
+        "How do I change my password?",
+        "How do I recover my account?"
+      ]
+    }
+  },
+  {
+    "id": "change-email",
+    "tags": [
+      "account"
+    ],
+    "answer": {
+      "es": "Ve a «Mi perfil», cambia el correo y confírmalo con el enlace que te llega a la dirección nueva.",
+      "en": "Go to «My profile», change the email and confirm it with the link sent to the new address."
+    },
+    "questions": {
+      "es": [
+        "¿Cómo cambio mi correo?",
+        "Quiero usar otro email en mi cuenta"
+      ],
+      "en": [
+        "How do I change my email?",
+        "I want to use a different email on my account"
+      ]
+    }
+  },
+  {
+    "id": "mobile-app",
+    "tags": [
+      "app"
+    ],
+    "answer": {
+      "es": "La app está en App Store y Google Play. Entra con la misma cuenta que usas en la web.",
+      "en": "The app is on the App Store and Google Play. Sign in with the same account you use on the web."
+    },
+    "questions": {
+      "es": [
+        "¿Hay app para el celular?",
+        "¿Dónde descargo la aplicación?",
+        "¿Tienen app para Android?"
+      ],
+      "en": [
+        "Is there a mobile app?",
+        "Where do I download the app?",
+        "Do you have an Android app?"
+      ]
+    }
+  },
+  {
+    "id": "languages",
+    "tags": [
+      "general"
+    ],
+    "answer": {
+      "es": "Todo el contenido está en español y en inglés. Puedes cambiar el idioma desde el menú de arriba.",
+      "en": "All content is in Spanish and English. You can switch the language from the top menu."
+    },
+    "questions": {
+      "es": [
+        "¿Las clases están en inglés?",
+        "¿Cómo cambio el idioma?"
+      ],
+      "en": [
+        "Are the classes in Spanish?",
+        "How do I change the language?"
+      ]
+    }
+  },
+  {
+    "id": "certificate",
+    "tags": [
+      "courses"
+    ],
+    "answer": {
+      "es": "Al terminar todas las lecciones de un módulo puedes descargar tu certificado desde la página del módulo.",
+      "en": "When you finish every lesson in a module you can download your certificate from the module page."
+    },
+    "questions": {
+      "es": [
+        "¿Dan certificado?",
+        "¿Cómo descargo mi certificado?"
+      ],
+      "en": [
+        "Do you give a certificate?",
+        "How do I download my certificate?"
+      ]
+    }
+  },
+  {
+    "id": "contact-support",
+    "tags": [
+      "general"
+    ],
+    "answer": {
+      "es": "Escríbenos aquí mismo o al correo de soporte. Respondemos en menos de 24 horas en días de semana.",
+      "en": "Write to us right here or by support email. We reply within 24 hours on weekdays."
+    },
+    "questions": {
+      "es": [
+        "¿Cómo contacto a soporte?",
+        "Necesito hablar con una persona"
+      ],
+      "en": [
+        "How do I contact support?",
+        "I need to talk to a person"
+      ]
+    }
+  },
+  {
+    "id": "free-content",
+    "tags": [
+      "plans"
+    ],
+    "answer": {
+      "es": "Sí. Tienes 7 días de prueba gratis al crear tu cuenta, sin tarjeta.",
+      "en": "Yes. You get a 7-day free trial when you create your account, no card needed."
+    },
+    "questions": {
+      "es": [
+        "¿Hay algo gratis?",
+        "¿Puedo probar antes de pagar?"
+      ],
+      "en": [
+        "Is there anything free?",
+        "Can I try it before paying?"
+      ]
+    }
+  }
+]
