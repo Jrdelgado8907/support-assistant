@@ -88,3 +88,7 @@ Ollama `bge-m3` embeddings · Slack Events API · Vitest.
 
 **ES** · Asistente de soporte: responde por significado con respuestas aprobadas por una persona y convierte
 lo demás en tickets. Web y Slack, español e inglés, gratis en local con Ollama + Postgres/pgvector.
+
+## License
+
+MIT, see [LICENSE](LICENSE).
